@@ -30,3 +30,33 @@ img {
     margin-bottom: 20px;
 }
 
+body {
+    background-color: black;
+    color: white;
+    
+}
+
+h1 {
+    animation: mudar-cor 3s infinite;
+}
+
+body {
+    @keyframes mudar-cor infinite {
+    0% {
+        color: red;
+        font-size: 40px;
+    }
+
+    50% {
+        color: blue;
+        font-size: 20px;
+    }
+
+    100% {
+        color: white;
+        font-size: 40px;
+    }
+}
+
+    
+}
